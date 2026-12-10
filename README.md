@@ -1,5 +1,7 @@
 # Laravel Discord Error Notifier
 
+English | [日本語](README.ja.md)
+
 Sends a Laravel project's errors to a Discord channel. One channel can serve many projects: every message shows the project name and environment.
 
 Requires Laravel 11 or later. Tested on Laravel 12.
