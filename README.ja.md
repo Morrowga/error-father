@@ -104,3 +104,7 @@ php artisan schedule:list | grep discord
 - サーバーやスケジューラーが停止している場合は通知できません。毎日のメッセージが届かないことが停止の目安になります。
 - コード内で捕捉してログに記録していないエラー。
 - ブラウザ側(Vue / JavaScript)のエラー。
+
+## ライセンス
+
+[MIT](LICENSE)

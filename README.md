@@ -104,3 +104,7 @@ It cannot recognise names or addresses written inside an error message, so limit
 - A stopped server or scheduler cannot report itself. The daily message going missing is the sign.
 - Errors that the code catches without logging are not seen.
 - Browser (Vue/JavaScript) errors are not included.
+
+## License
+
+[MIT](LICENSE)
