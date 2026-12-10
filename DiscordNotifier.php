@@ -16,7 +16,7 @@ use Throwable;
  * Sends errors of a Laravel project to a Discord channel. Reusable in any Laravel 11+ project.
  *
  * Install:
- *   1. Copy this file and config/discord-notifier.php.
+ *   1. Place this file at app/Support/DiscordNotifier.php and discord-notifier.php at config/discord-notifier.php.
  *   2. AppServiceProvider::boot():  \App\Support\DiscordNotifier::register();
  *   3. .env:
  *        DISCORD_ERROR_WEBHOOK=https://discord.com/api/webhooks/...

@@ -27,12 +27,14 @@ Time: 2026-01-01 00:00:05 JST
 
 ## Install
 
-1. Copy the two files into your project:
+1. Copy the two files from this repository into your project:
 
-   ```
-   app/Support/DiscordNotifier.php
-   config/discord-notifier.php
-   ```
+   | File here | Place it at |
+   |---|---|
+   | `DiscordNotifier.php` | `app/Support/DiscordNotifier.php` |
+   | `discord-notifier.php` | `config/discord-notifier.php` |
+
+   Create `app/Support/` if it does not exist. Keep the file names as they are.
 
 2. Register it in `app/Providers/AppServiceProvider.php`:
 
